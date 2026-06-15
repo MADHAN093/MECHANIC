@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GearHead India | OEM Car & Bike Spare Parts</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Top Announcement Bar -->
+    <div class="top-bar">
+        <p><i class="fa-solid fa-gears"></i> 100% Genuine Mechanical Spares | Next-Day Delivery across Metro Cities</p>
+    </div>
+
+    <!-- Header & Navigation -->
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <a href="#"><h2>Gear<span>Head</span></h2></a>
+            </div>
+            
+            <div class="search-bar">
+                <input type="text" placeholder="Enter Part No., Engine Code, or Vehicle Model (e.g., Swift VXI, Duke 390)...">
+                <button type="submit"><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+
+            <nav>
+                <ul>
+                    <li><a href="#" class="active">Home</a></li>
+                    <li><a href="#">Car Spares</a></li>
+                    <li><a href="#">Bike Spares</a></li>
+                    <li><a href="#">Engine Components</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-icons">
+                <a href="#" title="Garage Management"><i class="fa-solid fa-car-tunnel"></i></a>
+                <div class="cart-icon">
+                    <a href="#" title="Cart"><i class="fa-solid fa-cart-shopping"></i></a>
+                    <span class="cart-count">0</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Version-Specific Search Section -->
+    <section class="hero">
+        <div class="hero-overlay">
+            <div class="hero-content">
+                <h1>Exact-Fit Mechanical Spare Parts</h1>
+                <p>Filter by engine variant, production year, and trim level to eliminate compatibility errors.</p>
+                
+                <!-- Advanced Multi-Version Filter -->
+                <div class="part-finder-box">
+                    <h3><i class="fa-solid fa-magnifying-glass-gear"></i> Direct Compatibility Search</h3>
+                    <div class="dropdowns">
+                        <select name="vehicle-segment">
+                            <option value="">Segment (Car / Motorcycle)</option>
+                            <option value="car">Passenger Car</option>
+                            <option value="bike">Two-Wheeler / Bike</option>
+                        </select>
+                        <select name="brand">
+                            <option value="">Manufacturer (Maruti, Hyundai, KTM, Royal Enfield...)</option>
+                        </select>
+                        <select name="model-year">
+                            <option value="">Model Year & Generation</option>
+                        </select>
+                        <select name="engine-version">
+                            <option value="">Engine Variant / Fuel Type (e.g., 1.2L Kappa, 1.3L DDiS)</option>
+                        </select>
+                        <button class="btn-search">Search Inventory</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mechanical Category Overview -->
+    <section class="categories section-container">
+        <h2 class="section-title">Browse Parts Inventory</h2>
+        <div class="category-grid">
+            <div class="category-card">
+                <img src="IMAGES/Screenshot 2026-06-08 130153.png" alt="Internal Engine Spares">
+                <h3>Pistons, Valves & Engine Components</h3>
+            </div>
+            <div class="category-card">
+                <img src="https://images.unsplash.com/photo-1552656967-7a0991a13906?auto=format&fit=crop&q=80&w=400" alt="Performance Tyres">
+                <h3>Radial Tyres & Wheel Assemblies</h3>
+            </div>
+            <div class="category-card">
+                <img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&q=80&w=400" alt="Friction Spares">
+                <h3>Brake Rotors, Pads & Calipers</h3>
+            </div>
+            <div class="category-card">
+                <img src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&q=80&w=400" alt="Suspension Components">
+                <h3>Shock Absorbers & Strut Assemblies</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specific Variant & Price Grid -->
+    <section class="products section-container">
+        <h2 class="section-title">Verified Mechanical Inventory</h2>
+        <p class="section-subtitle">Real-time dealer stock matching manufacturer specifications</p>
+
+        <div class="product-grid">
+            
+            <!-- Product 1: Car Friction Components -->
+            <div class="product-card">
+                <div class="badge">Car Spares</div>
+                <img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&q=80&w=500" alt="Brembo Front Brake Pads">
+                <div class="product-details">
+                    <span class="part-no">SKU: BRM-P85121</span>
+                    <h3>Brembo Premium Disc Brake Pad Set</h3>
+                    <p class="compatibility">
+                        <i class="fa-solid fa-circle-info"></i> 
+                        <strong>Fits:</strong> Maruti Swift (All Generations 2005-2024), Dzire (Tour/VXI/ZXI), Ritz, Baleno Hatchback.
+                    </p>
+                    <div class="price-action">
+                        <span class="price">₹5,199</span>
+                        <button class="add-to-cart" title="Add to Order"><i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 2: Two-Wheeler Tyres -->
+            <div class="product-card">
+                <div class="badge">Bike Spares</div>
+                <img src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&q=80&w=500" alt="Michelin Motorcycle Tyre">
+                <div class="product-details">
+                    <span class="part-no">SKU: MCH-PLS2-17</span>
+                    <h3>Michelin Pilot Street 2 Tubeless Tyre (120/80-17)</h3>
+                    <p class="compatibility">
+                        <i class="fa-solid fa-circle-info"></i> 
+                        <strong>Fits:</strong> Bajaj Pulsar 150/180/220F, TVS Apache RTR 160/180, Honda CB Unicorn 160.
+                    </p>
+                    <div class="price-action">
+                        <span class="price">₹3,700</span>
+                        <button class="add-to-cart" title="Add to Order"><i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 3: Engine Electrical Spares -->
+            <div class="product-card">
+                <div class="badge">Ignition System</div>
+                <img src="https://images.unsplash.com/photo-1486006920555-c77dce18193b?auto=format&fit=crop&q=80&w=500" alt="NGK Laser Iridium Spark Plugs">
+                <div class="product-details">
+                    <span class="part-no">SKU: NGK-IR-4X</span>
+                    <h3>NGK Laser Iridium Spark Plugs (Pack of 4)</h3>
+                    <p class="compatibility">
+                        <i class="fa-solid fa-circle-info"></i> 
+                        <strong>Fits:</strong> Hyundai 1.2L Kappa Engines (i10 Grand, i20 Elite, Aura, Venue Petrol Versions).
+                    </p>
+                    <div class="price-action">
+                        <span class="price">₹3,450</span>
+                        <button class="add-to-cart" title="Add to Order"><i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 4: Critical Engine Overhaul Spares -->
+            <div class="product-card">
+                <div class="badge">Engine Drive Train</div>
+                <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&q=80&w=500" alt="Timing Belt Kit">
+                <div class="product-details">
+                    <span class="part-no">SKU: GTS-TBK-DDIIS</span>
+                    <h3>Gates Heavy Duty Timing Belt & Water Pump Kit</h3>
+                    <p class="compatibility">
+                        <i class="fa-solid fa-circle-info"></i> 
+                        <strong>Fits:</strong> Fiat-sourced 1.3L DDiS / Quadrajet Diesel Engines (Swift Diesel, Ertiga, Ciaz, Punto).
+                    </p>
+                    <div class="price-action">
+                        <span class="price">₹6,890</span>
+                        <button class="add-to-cart" title="Add to Order"><i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Technical Parameter Highlights -->
+    <section class="trust-features">
+        <div class="feature">
+            <i class="fa-solid fa-microchip"></i>
+            <h3>OES & OEM Variant Mapping</h3>
+            <p>Parts are index-mapped to specific chassis structures and engine displacement versions.</p>
+        </div>
+        <div class="feature">
+            <i class="fa-solid fa-scale-balanced"></i>
+            <h3>Regulated Fair Pricing</h3>
+            <p>Transparent pricing metrics tied directly to manufacturer authorized baseline distributor rates.</p>
+        </div>
+        <div class="feature">
+            <i class="fa-solid fa-shield-halved"></i>
+            <h3>Fitment Legal Guarantee</h3>
+            <p>Full financial coverage return window if the part fails mechanical matching on specified trims.</p>
+        </div>
+    </section>
+
+    <!-- Footer Area -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-about">
+                <h3>Gear<span>Head</span> Spares</h3>
+                <p>Industrial-tier sourcing platform for mechanical automotive assemblies, power transmission spares, and heavy-wear chassis elements.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Fitment Support</h4>
+                <ul>
+                    <li><a href="#">Engine Code Verification</a></li>
+                    <li><a href="#">Chassis/VIN Number Guide</a></li>
+                    <li><a href="#">Return Logistical Policies</a></li>
+                    <li><a href="#">Workshop Supply Channels</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Mechanical Helpdesk</h4>
+                <p><i class="fa-solid fa-phone"></i> 1800-419-SPARE (Toll-Free)</p>
+                <p><i class="fa-solid fa-envelope"></i> engineering@gearheadspares.in</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 GearHead Mechanical Spares Pvt. Ltd. All regional catalog nomenclature recognized.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
